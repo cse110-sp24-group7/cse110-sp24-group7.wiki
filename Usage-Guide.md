@@ -2,7 +2,15 @@
 
 ## Contents
 
-
+- [Usage Guide!](#usage-guide)
+  - [Contents](#contents)
+      - [App Starting Point](#app-starting-point)
+    - [Introduction](#introduction)
+    - [Add Task/Journal](#add-taskjournal)
+    - [Motivation](#motivation)
+      - [Edit/Delete](#editdelete)
+      - [All Task View](#all-task-view)
+      - [Vault](#vault)
 
 #### App Starting Point
 
