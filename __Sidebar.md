@@ -4,5 +4,5 @@
 4. [Getting Started](Usage-Guide)
 5. [Design](Design)
 6. [Development](Development)
-7.  [Contributors]((https://cse110-sp24-group7.github.io/cse110-sp24-group7/admin/team.html))
+7.  [Contributors](https://cse110-sp24-group7.github.io/cse110-sp24-group7/admin/team.html)
 8.  [License](License)  
