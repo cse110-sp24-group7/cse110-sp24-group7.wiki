@@ -1,4 +1,4 @@
-![Akatsuki Banner](assets/Akatsuki%207%20Banner.png)
+![Akatsuki Banner](assets/Akatsuki%207%20Logo.png)
 
 ## Table of Contents
 

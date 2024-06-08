@@ -58,6 +58,6 @@ The all task view is also self explanatory as it allows you to look at all of yo
 
 #### Vault
 
-The vault is where you can store files. Images, such as screenshots, will have a preview of what the image looks like. Other files such as pdf or txt files will have a generic icon for them. The vault has a search tool in the top right and a way to add files onm the top left. You can also filter by file types using the scrollable filter to the right of the search tool. <br> ![Vault!](assets/Usage/Vault.png) 
+The vault is where you can store files. Images, such as screenshots, will have a preview of what the image looks like. Other files such as pdf or txt files will have a generic icon for them. The vault has a search tool in the top right and a way to add files on the top left. You can also filter by file types using the scrollable filter to the right of the search tool. <br> ![Vault!](assets/Usage/Vault.png) 
 
 Thank you for visiting our repository! (Enjoy the cute puppy pics :D). 
