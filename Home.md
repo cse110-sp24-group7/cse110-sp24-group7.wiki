@@ -1,4 +1,4 @@
-
+![Akatsuki Banner](assets/Akatsuki%207%20Banner.png)
 
 ## Table of Contents
 
@@ -56,3 +56,5 @@ We compartmentalized our project into the following sections:
 ## End Remarks
 
 Here at the *Akatsuki 7* Dev Team, we are excited to share our project with you. We hope that you find our project useful and that it can help you in your developer journey. We are excited to see where this project goes and how it can help developers in the future.
+
+[Back to Top](#table-of-contents)
