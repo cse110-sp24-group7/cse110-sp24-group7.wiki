@@ -34,7 +34,7 @@ If you are on Windows, you might encounter a screen that looks like this.<br> ![
 
 To run the app, you will have to click on the "More info" button and then you will get the option to run the app through a button that says "Run anyway".<br> ![Run!](assets/Windows/Run.png)
 
-Once you've successfuly launched the app, you should get a screen like this. <br> ![Open!](assets/Windows/Open.png)
+Once you've successfuly launched the app, you should get a screen like this. <br> ![Open!](assets/Mac/HomePage.png)
 
 ## Mac
 
