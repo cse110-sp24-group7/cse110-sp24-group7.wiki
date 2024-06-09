@@ -29,6 +29,9 @@ To motivate to your project managers and your product managers(as well as to fle
 
 To create a task, you can click the "Add Task" button. <br>![AddTask!](assets/Usage/AddTask.png)
 
+![AddTask](assets/gifs/task-add.gif)
+![Addonly](assets/gifs/task-addonly.gif)
+
 You can then fill out the fields necessary which are the title, due date, expected time and priority. The labels and description are not required when creating a task. <br> ![TaskPopup!](assets/Usage/TaskPopup.png)
 
 ![TaskPopup](assets/gifs/task-edit.gif)
@@ -61,6 +64,8 @@ The edit and delete button are pretty self explanatory. The edit opens up the se
 #### All Task View
 
 The all task view is also self explanatory as it allows you to look at all of your tasks. You can sear a specific task in the search bar at the top left. You can also filter out task through labels and priorities in the top right. <br> ![All Task!](assets/Usage/AllTask.png) 
+
+![AllTask](assets/gifs/alltasks-scroll.gif)
 
 #### Vault
 
