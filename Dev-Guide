@@ -1,6 +1,21 @@
 # Developer Guide
 
 ## Table of Contents
+- [Developer Guide](#developer-guide)
+  - [Table of Contents](#table-of-contents)
+  - [Cloning the repo](#cloning-the-repo)
+  - [Setting up the environment](#setting-up-the-environment)
+  - [Running the project](#running-the-project)
+  - [Packaging the project](#packaging-the-project)
+  - [Testing the project](#testing-the-project)
+    - [Unit tests](#unit-tests)
+  - [Repo Composition](#repo-composition)
+  - [Frontend](#frontend)
+  - [Middleware](#middleware)
+  - [Backend](#backend)
+  - [Documentation](#documentation)
+  - [Tests](#tests)
+  - [CI/CD](#cicd)
 
 ## Cloning the repo
 
