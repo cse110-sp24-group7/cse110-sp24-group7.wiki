@@ -52,6 +52,10 @@ We have two types of tests in our project: **Unit tests** and **End-to-End tests
 
 Using **Jest**, running `npm test:unit` will run all the unit tests in the `__tests__` folder. These unit tests are primiarly for our file Manager system in `source/project/scripts/fileMgr.js` and our Database system in `source/project/scripts/database/dbMgr.js`. 
 
+## E2E Tests
+
+Using **Playwright** running `nom test:E2E` when you have a valid version of `node` installed will run all the tests in `__tests__/playwright` that grab files from the `fileSource` folder. Make sure that you clear out any files that are already in the file, or decide to make a script that does that for you automatically! The test will then run tests for different types of browsers: Chromium, Firefox, Webkit(Safari), and you can see the results via running `npx playwright show-report`. 
+
 ## Repo Composition
 
 ## Frontend
