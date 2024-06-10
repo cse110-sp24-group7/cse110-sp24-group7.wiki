@@ -9,6 +9,7 @@
   - [Packaging the project](#packaging-the-project)
   - [Testing the project](#testing-the-project)
     - [Unit tests](#unit-tests)
+    - [End to End Tests](#e2e-tests)
   - [Repo Composition](#repo-composition)
   - [Frontend](#frontend)
   - [Middleware](#middleware)
