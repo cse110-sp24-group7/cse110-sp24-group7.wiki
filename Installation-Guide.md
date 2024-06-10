@@ -12,7 +12,7 @@
 
 ## Installers/Distributables
 
-Please navigate to this link: [Installers](https://github.com/cse110-sp24-group7/cse110-sp24-group7/releases/tag/v0.1.0) and select the installer that best suits your machine. Either Windows, Mac, or Linux. 
+Please navigate to this link: [Installers](https://github.com/cse110-sp24-group7/cse110-sp24-group7/releases/tag/v1.0.0) and select the installer that best suits your machine. Either Windows, Mac, or Linux. 
 
 ![Releases](assets/Releases.png)
 
